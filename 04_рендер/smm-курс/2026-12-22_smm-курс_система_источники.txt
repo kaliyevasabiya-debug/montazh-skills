@@ -1,0 +1,35 @@
+# Источники и лицензии
+
+Все видео — с Internet Archive, выложены самими авторами. Лицензия CC BY: можно в коммерции, нужно указать автора. Клипы обрезаны, ускорены, скорректирован цвет.
+
+| Клип | Автор | Лицензия | Ссылка |
+|---|---|---|---|
+| fire: Fireworks Slow Motion | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/HdFireworks |
+| clover: Ant Hill With Clover (Free to Use Stock Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/FreeStockFootageOfAnAntHillAndClover |
+| piano: Inside Piano Alt Angle | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/InsidePianoAltAngleStockFootage |
+| meter: Meter 1 (Free to Use HD Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/Meter1 |
+| notes: 4K Free Stock Footage: Man and Woman Taking Notes (3 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/man-taking-notes-woman-4k-free-stock-footage |
+| bulb: Light Bulb (Royalty Free Stock Video) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/LightBulbroyaltyFreeStockVideo |
+| coffee: Coffee Cup (Royalty Free Stock Video) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/CoffeeCup |
+| proj: Projector (Royalty Free Stock Video) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/ProjectorroyaltyFreeStockVideo |
+| guitar: 4K Free Stock Footage: Outside Candle Lantern (10 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/4k-man-playing-guitar |
+| cake: 4K Free Stock Footage: Cake, Chocolate and Strawberries (3 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/4k-free-stock-footage-mariojrmatos-chocolate-strawberries-cake |
+| sun: Sunrise Time Lapse | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/SunriseTimeLapse |
+| daff: Daffodil Time Lapse - Wide | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/DaffodilTimeLapse-Wide |
+| type: Typewriter Close Up - Slow Motion (Free to Use HD Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/TypewriterCloseUp-SlowMotion |
+| match: Match Strike Slow Motion - Vertical (Free to Use HD Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/MatchStrikeSlowMotionVertical |
+| marker: Trail Marker (Royalty Free Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/TrailMarker |
+| map: 4K Free Stock Footage: World Map (10 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/worldmapvideosfreestockfootagemariojrmatos |
+| books: 4K Free Stock Footage: Old Books on a Bookshelf (Book Spine Close-up) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/mariojrmatosoldbooksfreestockfootage |
+| flowers: 4K Free Stock Footage: Women Cutting Flowers and Flower Bouquet (5 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/freestockfootageflowerarrangement |
+| cookies: Baking Cookies (Free to Use HD Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/BakingCookies |
+| feet: 4K Free Stock Footage: Couple’s Feet, Slow Motion (2 videos) | Mário J.R. Matos | https://creativecommons.org/licenses/by/4.0/ | https://archive.org/details/4k-free-stock-footage-mariojrmatos-couples-feet |
+| leaf: Last Leaf in Winter (Free to Use HD Stock Video Footage) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/FreeStockFootage_Last_Leaf |
+| blinds: Window Blinds (Royalty Free Stock Video) | Jeffrey Beach (Beachfront Productions) | http://creativecommons.org/licenses/by/3.0/ | https://archive.org/details/WindowBlinds |
+
+Музыка: «Inspired» — Kevin MacLeod (incompetech.com), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Шрифты: Montserrat, Great Vibes — SIL OFL (Google Fonts).
+Звуки: из библиотеки скилла clean-premium.
+
+## Подпись для описания рилса
+Видео: Beachfront B-Roll (Jeffrey Beach), Mário J.R. Matos — CC BY. Музыка: «Inspired», Kevin MacLeod (incompetech.com), CC BY 4.0.
