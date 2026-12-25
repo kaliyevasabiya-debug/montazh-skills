@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Сабия Калиева — монтаж видео</title>
+<meta name="description" content="Работы: моушн-графика, реклама, личные истории, разборы, обзоры.">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="Сабия Калиева">
+<meta property="og:description" content="Монтаж видео">
+<meta property="og:image" content="https://kaliyevasabiya-debug.github.io/montazh-skills/poster/1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23fff'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%230b0b0d'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Unbounded;src:url(fonts/unbounded-cyrillic.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Onest;src:url(fonts/onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;src:url(fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:dark;--bg:#0b0b0d;--ink:#fff;--card:#1a1a1e}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 16px/1.25 Onest,system-ui,sans-serif;overflow-x:clip}
+body.open{overflow:hidden}
+button{font:inherit;color:inherit;border:0;padding:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wrap{max-width:1360px;margin:auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1{margin:0;font:800 clamp(28px,8.2vw,56px)/1.05 Unbounded,Onest,sans-serif;letter-spacing:-.03em}
+header p{margin:8px 0 18px;font-size:clamp(18px,4.8vw,26px)}
+
+#grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.card{display:block;width:100%;text-align:left}
+.card video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:var(--card);border-radius:20px;pointer-events:none}
+.card span{display:block;padding:10px 4px 0}
+@media(min-width:700px){#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 18px}.card span{font-size:18px}}
+@media(min-width:1080px){#grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(hover:hover){.card video{transition:transform .2s}.card:hover video{transform:scale(1.02)}}
+
+.insta{display:block;max-width:440px;margin:36px auto 0;padding:20px;border-radius:20px;background:#fff;color:#0b0b0d;text-align:center;text-decoration:none;font-size:18px}
+
+#view{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;color:var(--ink);background:#000;overflow:hidden;touch-action:none;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#view[open]{display:flex;flex-direction:column}
+.bar{flex:none;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px}
+.bar b{flex:1;font-size:18px}
+.bar button{flex:none;width:44px;height:44px;border-radius:50%;background:#26262b;display:grid;place-items:center}
+.bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#full{flex:1;min-height:0;width:100%;object-fit:contain;outline:0}
+@media(min-width:900px){
+#prev,#next{position:absolute;top:50%;width:60px;height:60px;margin-top:-30px;z-index:1}
+#prev{left:32px}#next{right:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Сабия Калиева</h1>
+    <p>Монтаж видео</p>
+  </header>
+  <main id="grid"></main>
+  <a class="insta" href="https://www.instagram.com/sabiya_kaliyeva/" target="_blank" rel="noopener">Написать в Instagram</a>
+</div>
+
+<dialog id="view" aria-labelledby="name">
+  <div class="bar">
+    <b id="name"></b>
+    <button id="prev" aria-label="Предыдущая работа"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="next" aria-label="Следующая работа"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button id="close" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <video id="full" controls playsinline preload="auto"></video>
+</dialog>
+
+<script>
+/* ================= СПИСОК РАБОТ =================
+   Новая работа: положите видео в папку video (например video/6.mp4)
+   и добавьте сюда строку с именем файла и названием.
+   По желанию: preview/6.mp4 — короткое превью без звука, poster/6.jpg — кадр.
+   Если превью нет, в карточке без звука играет само видео. */
+const WORKS = [
+  { file: '1', title: 'Моушн-графика' },
+  { file: '2', title: 'Реклама магазина' },
+  { file: '3', title: 'Личная история' },
+  { file: '4', title: 'Разбор фильма' },
+  { file: '5', title: 'Обзор товара' },
+];
+/* ================================================ */
+
+const $ = id => document.getElementById(id);
+const view = $('view'), full = $('full'), visible = new Set();
+let now = 0;
+
+const playCard = v => { if (!view.open && !document.hidden) v.play().catch(() => {}); };
+const playVisible = () => visible.forEach(playCard);
+const watcher = new IntersectionObserver(list => list.forEach(e => {
+  if (e.isIntersecting) { visible.add(e.target); playCard(e.target); }
+  else { visible.delete(e.target); e.target.pause(); }
+}), { threshold: 0.15 });
+
+WORKS.forEach((w, i) => {
+  const card = document.createElement('button');
+  card.className = 'card';
+  const v = document.createElement('video');
+  v.muted = v.defaultMuted = v.loop = v.autoplay = v.playsInline = true;
+  v.setAttribute('playsinline', '');
+  v.preload = 'metadata';
+  v.poster = `poster/${w.file}.jpg`;
+  v.onerror = () => { v.onerror = null; v.src = `video/${w.file}.mp4`; if (visible.has(v)) playCard(v); };
+  v.src = `preview/${w.file}.mp4`;
+  const t = document.createElement('span');
+  t.textContent = w.title;
+  card.append(v, t);
+  card.onclick = () => openWork(i);
+  $('grid').append(card);
+  watcher.observe(v);
+});
+
+function show(i) {
+  now = (i + WORKS.length) % WORKS.length;
+  const w = WORKS[now];
+  $('name').textContent = w.title;
+  full.poster = `poster/${w.file}.jpg`;
+  full.src = `video/${w.file}.mp4`;
+  full.muted = false;
+  full.volume = 1;
+  full.play().catch(() => {});
+}
+function openWork(i) {
+  document.querySelectorAll('.card video').forEach(v => v.pause());
+  view.showModal();
+  document.body.classList.add('open');
+  history.pushState({ work: 1 }, '');   // кнопка «Назад» на телефоне закрывает видео
+  show(i);
+}
+view.addEventListener('close', () => {
+  full.pause();
+  full.removeAttribute('src');
+  full.load();
+  document.body.classList.remove('open');
+  if (history.state?.work) history.back();
+  playVisible();
+});
+addEventListener('popstate', () => { if (view.open) view.close(); });
+
+$('close').onclick = () => view.close();
+$('prev').onclick = () => show(now - 1);
+$('next').onclick = () => show(now + 1);
+view.addEventListener('keydown', e => {
+  const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+  if (d) { e.preventDefault(); e.stopPropagation(); show(now + d); }
+}, true);
+
+/* Свайп влево/вправо. Нижняя полоса видео — перемотка, там свайп не ловим. */
+let start = null;
+view.addEventListener('touchstart', e => {
+  const t = e.touches[0];
+  start = e.touches.length === 1 && t.clientY < full.getBoundingClientRect().bottom - 110 ? [t.clientX, t.clientY] : null;
+}, { passive: true });
+view.addEventListener('touchend', e => {
+  if (!start) return;
+  const dx = e.changedTouches[0].clientX - start[0], dy = e.changedTouches[0].clientY - start[1];
+  start = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(now + (dx < 0 ? 1 : -1));
+}, { passive: true });
+
+document.addEventListener('visibilitychange', () => document.hidden ? visible.forEach(v => v.pause()) : playVisible());
+/* Если телефон запретил автозапуск (режим экономии), запускаем при первом касании. */
+addEventListener('touchend', playVisible, { once: true, passive: true });
+</script>
+</body>
+</html>
